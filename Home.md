@@ -1,6 +1,6 @@
 # Wiki
 ## Installation
-1. Download the dependency service from the releases page.
+1. Download the latest version of the dependency service from the [releases page](https://github.com/AnjoEscuro/KissAnime-Discord-Rich-Presence/releases).
 
 ![Imgur](https://imgur.com/download/Y6qMeSy)
 
